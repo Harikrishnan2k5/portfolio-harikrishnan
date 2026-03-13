@@ -36,11 +36,11 @@ export default function Contact() {
             </p>
 
             <div className="flex flex-col gap-6 mt-4">
-              <a href="mailto:harikrishnan12216942@gmail.com" className="flex items-center gap-4 text-gray-300 hover:text-white transition-colors group">
+              <a href="mailto:hari16krishnan2k5@gmail.com" className="flex items-center gap-4 text-gray-300 hover:text-white transition-colors group">
                 <div className="w-12 h-12 rounded-full glass flex items-center justify-center group-hover:bg-blue-500/20 transition-all group-hover:text-blue-400 border border-white/5 group-hover:border-blue-500/30">
                   <Mail className="w-5 h-5" />
                 </div>
-                <span className="text-lg">harikrishnan12216942@gmail.com</span>
+                <span className="text-lg">hari16krishnan2k5@gmail.com</span>
               </a>
 
               <a href="tel:+916369314118" className="flex items-center gap-4 text-gray-300 hover:text-white transition-colors group">

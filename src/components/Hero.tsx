@@ -114,7 +114,7 @@ export default function Hero() {
           {[
             { icon: Github, href: "https://github.com/Harikrishnan2k5" },
             { icon: Linkedin, href: "https://www.linkedin.com/in/harikrishnan0/" },
-            { icon: Mail, href: "mailto:harikrishnan12216942@gmail.com" },
+            { icon: Mail, href: "mailto:hari16krishnan2k5@gmail.com" },
           ].map((social, idx) => (
             <a
               key={idx}

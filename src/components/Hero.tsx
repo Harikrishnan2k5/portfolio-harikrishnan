@@ -7,18 +7,7 @@ import Image from "next/image";
 export default function Hero() {
   return (
     <section id="hero" className="w-full min-h-screen flex items-center justify-center pt-20 relative overflow-hidden">
-      {/* Background gradients & Spacey animated glow */}
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-blue-900/20 via-[#0a0a0a] to-[#0a0a0a] z-0" />
-      <motion.div 
-        animate={{ scale: [1, 1.2, 1], opacity: [0.3, 0.5, 0.3] }}
-        transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
-        className="absolute top-1/4 left-1/4 w-[500px] h-[500px] bg-blue-600/30 rounded-full blur-[150px] pointer-events-none z-0" 
-      />
-      <motion.div 
-        animate={{ scale: [1, 1.5, 1], opacity: [0.2, 0.4, 0.2] }}
-        transition={{ duration: 10, repeat: Infinity, ease: "easeInOut", delay: 1 }}
-        className="absolute bottom-1/4 right-1/4 w-[600px] h-[600px] bg-indigo-600/20 rounded-full blur-[150px] pointer-events-none z-0" 
-      />
+      {/* Background gradients removed to show LiquidEther */}
       
       <div className="container mx-auto px-6 flex flex-col items-center text-center z-10">
         <motion.div
